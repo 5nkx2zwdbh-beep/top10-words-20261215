@@ -13,3 +13,4 @@ for src in sorted(in_dir.glob("*.in")) if in_dir.is_dir() else []:
     (out_dir / (src.stem + ".out")).write_text(
         "".join(f"{w} {n}\n" for w, n in top), encoding="utf-8")
 print("top10 ready")
+# Revised: tie-break is lexicographic ascending.
